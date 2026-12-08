@@ -86,6 +86,38 @@ const projects = [
       "REST API integration",
     ],
   },
+  {
+  id: 3,
+  title: "HIRU Car Rental",
+  subtitle: "Online Car Rental Platform",
+  category: "Web Application Development",
+  image: assets.hirucar,
+  description:
+    "A modern car rental web application designed to help users explore available vehicles, compare car details, and find their ideal rental car through a simple and user-friendly interface.",
+  contribution:
+    "Developed the frontend using Next.js and TypeScript, including the homepage, responsive navigation, car catalogue, search and filter functionality, about page, contact page, and user authentication interfaces.",
+  year: "2026",
+  github: "https://github.com/DevHirusha/CarHub-NextJs",
+  technologies: [
+    { name: "Next.js", icon: FaReact },
+    { name: "React", icon: FaReact },
+    { name: "TypeScript", icon: FaCode },
+    { name: "Tailwind CSS", icon: FaCss3Alt },
+    { name: "JavaScript", icon: FaJs },
+  ],
+  features: [
+    "Modern and responsive user interface",
+    "Car catalogue and vehicle listings",
+    "Car search functionality",
+    "Vehicle filtering by manufacturer",
+    "Fuel type and production year filters",
+    "Detailed car information",
+    "User sign-in and authentication interfaces",
+    "About Us and Contact Us pages",
+    "Interactive navigation and smooth scrolling",
+    "Modern green-themed design",
+  ],
+},
 ];
 
 // Project Card
