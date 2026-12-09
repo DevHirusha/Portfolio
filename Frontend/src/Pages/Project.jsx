@@ -19,6 +19,8 @@ import {
   FaJs,
   FaTools,
   FaShieldAlt,
+  FaPython,
+  FaHtml5,
 } from "react-icons/fa";
 
 import assets from "../assets/assets.js";
@@ -87,37 +89,69 @@ const projects = [
     ],
   },
   {
-  id: 3,
-  title: "HIRU Car Rental",
-  subtitle: "Online Car Rental Platform",
-  category: "Web Application Development",
-  image: assets.hirucar,
-  description:
-    "A modern car rental web application designed to help users explore available vehicles, compare car details, and find their ideal rental car through a simple and user-friendly interface.",
-  contribution:
-    "Developed the frontend using Next.js and TypeScript, including the homepage, responsive navigation, car catalogue, search and filter functionality, about page, contact page, and user authentication interfaces.",
-  year: "2026",
-  github: "https://github.com/DevHirusha/CarHub-NextJs",
-  technologies: [
-    { name: "Next.js", icon: FaReact },
-    { name: "React", icon: FaReact },
-    { name: "TypeScript", icon: FaCode },
-    { name: "Tailwind CSS", icon: FaCss3Alt },
-    { name: "JavaScript", icon: FaJs },
-  ],
-  features: [
-    "Modern and responsive user interface",
-    "Car catalogue and vehicle listings",
-    "Car search functionality",
-    "Vehicle filtering by manufacturer",
-    "Fuel type and production year filters",
-    "Detailed car information",
-    "User sign-in and authentication interfaces",
-    "About Us and Contact Us pages",
-    "Interactive navigation and smooth scrolling",
-    "Modern green-themed design",
-  ],
-},
+    id: 3,
+    title: "HIRU Car Rental",
+    subtitle: "Online Car Rental Platform",
+    category: "Web Application Development",
+    image: assets.hirucar,
+    description:
+      "A modern car rental web application designed to help users explore available vehicles, compare car details, and find their ideal rental car through a simple and user-friendly interface.",
+    contribution:
+      "Developed the frontend using Next.js and TypeScript, including the homepage, responsive navigation, car catalogue, search and filter functionality, about page, contact page, and user authentication interfaces.",
+    year: "2026",
+    github: "https://github.com/DevHirusha/CarHub-NextJs",
+    technologies: [
+      { name: "Next.js", icon: FaReact },
+      { name: "React", icon: FaReact },
+      { name: "TypeScript", icon: FaCode },
+      { name: "Tailwind CSS", icon: FaCss3Alt },
+      { name: "JavaScript", icon: FaJs },
+    ],
+    features: [
+      "Modern and responsive user interface",
+      "Car catalogue and vehicle listings",
+      "Car search functionality",
+      "Vehicle filtering by manufacturer",
+      "Fuel type and production year filters",
+      "Detailed car information",
+      "User sign-in and authentication interfaces",
+      "About Us and Contact Us pages",
+      "Interactive navigation and smooth scrolling",
+      "Modern green-themed design",
+    ],
+  },
+  {
+    id: 4,
+    title: "ToDo App",
+    subtitle: "Task Management Application",
+    category: "Web Application Development",
+    image: assets.todo,
+    description:
+      "A simple and user-friendly task management web application designed to help users organize their daily activities, manage tasks, track progress, and improve productivity through an intuitive interface.",
+    contribution:
+      "Developed the web application using Python and Django, implementing task creation, task viewing, task updating, task deletion, and user-friendly task management features. Also configured Django Admin for managing application data.",
+    year: "2026",
+    github: "https://github.com/DevHirusha/Django-Todo-App",
+    technologies: [
+      { name: "Python", icon: FaPython },
+      { name: "Django", icon: FaCode },
+      { name: "HTML5", icon: FaHtml5 },
+      { name: "CSS3", icon: FaCss3Alt },
+      { name: "SQLite", icon: FaDatabase },
+    ],
+    features: [
+      "Create new daily tasks",
+      "View all available tasks",
+      "Update existing tasks",
+      "Delete completed or unwanted tasks",
+      "Organize daily activities",
+      "Track task completion",
+      "User-friendly interface",
+      "Django Admin dashboard",
+      "Database integration using SQLite",
+      "CRUD functionality",
+    ],
+  },
 ];
 
 // Project Card
